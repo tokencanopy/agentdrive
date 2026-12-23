@@ -36,7 +36,7 @@
     "@tokencanopy/agentdrive-sdk": "0.0.4",
     "@tokencanopy/mcp-auth": "0.1.0",
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
